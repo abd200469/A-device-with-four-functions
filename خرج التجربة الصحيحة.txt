@@ -1,0 +1,53 @@
+519
+buzzer     C= 3 T= 15 prio=3  runs=1041  worst= 13 ms  misses=0
+display    C=11 T= 30 prio=4  runs= 521  worst= 10 ms  misses=0
+---- t = 18285 ms ----
+distance   C= 1 T=  5 prio=1  runs=3539  worst= 23 ms  misses=2945
+brakes     C= 2 T= 10 prio=2  runs=1772  worst= 18 ms  misses=590
+buzzer     C= 3 T= 15 prio=3  runs=1183  worst= 13 ms  misses=0
+display    C=11 T= 30 prio=4  runs= 592  worst= 10 ms  misses=0
+---- t = 20415 ms ----
+distance   C= 1 T=  5 prio=1  runs=3965  worst= 23 ms  misses=3300
+brakes     C= 2 T= 10 prio=2  runs=1985  worst= 18 ms  misses=661
+buzzer     C= 3 T= 15 prio=3  runs=1325  worst= 13 ms  misses=0
+display    C=11 T= 30 prio=4  runs= 663  worst= 10 ms  misses=0
+---- t = 22545 ms ----
+distance   C= 1 T=  5 prio=1  runs=4391  worst= 23 ms  misses=3655
+brakes     C= 2 T= 10 prio=2  runs=2198  worst= 18 ms  misses=732
+buzzer     C= 3 T= 15 prio=3  runs=1467  worst= 13 ms  misses=0
+display    C=11 T= 30 prio=4  runs= 734  worst= 10 ms  misses=0
+---- t = 24675 ms ----
+distance   C= 1 T=  5 prio=1  runs=4817  worst= 23 ms  misses=4010
+brakes     C= 2 T= 10 prio=2  runs=2411  worst= 18 ms  misses=803
+buzzer     C= 3 T= 15 prio=3  runs=1609  worst= 13 ms  misses=0
+display    C=11 T= 30 prio=4  runs= 805  worst= 10 ms  misses=0
+---- t = 26805 ms ----
+distance   C= 1 T=  5 prio=1  runs=5243  worst= 23 ms  misses=4365
+brakes     C= 2 T= 10 prio=2  runs=2624  worst= 18 ms  misses=874
+buzzer     C= 3 T= 15 prio=3  runs=1751  worst= 13 ms  misses=0
+display    C=11 T= 30 prio=4  runs= 876  worst= 10 ms  misses=0
+---- t = 28935 ms ----
+distance   C= 1 T=  5 prio=1  runs=5669  worst= 23 ms  misses=4720
+brakes     C= 2 T= 10 prio=2  runs=2837  worst= 18 ms  misses=945
+buzzer     C= 3 T= 15 prio=3  runs=1893  worst= 13 ms  misses=0
+display    C=11 T= 30 prio=4  runs= 947  worst= 10 ms  misses=0
+---- t = 31065 ms ----
+distance   C= 1 T=  5 prio=1  runs=6095  worst= 23 ms  misses=5075
+brakes     C= 2 T= 10 prio=2  runs=3050  worst= 18 ms  misses=1016
+buzzer     C= 3 T= 15 prio=3  runs=2035  worst= 13 ms  misses=0
+display    C=11 T= 30 prio=4  runs=1018  worst= 10 ms  misses=0
+---- t = 33195 ms ----
+distance   C= 1 T=  5 prio=1  runs=6521  worst= 23 ms  misses=5430
+brakes     C= 2 T= 10 prio=2  runs=3263  worst= 18 ms  misses=1087
+buzzer     C= 3 T= 15 prio=3  runs=2177  worst= 13 ms  misses=0
+display    C=11 T= 30 prio=4  runs=1089  worst= 10 ms  misses=0
+---- t = 35325 ms ----
+distance   C= 1 T=  5 prio=1  runs=6947  worst= 23 ms  misses=5785
+brakes     C= 2 T= 10 prio=2  runs=3476  worst= 18 ms  misses=1158
+buzzer     C= 3 T= 15 prio=3  runs=2319  worst= 13 ms  misses=0
+display    C=11 T= 30 prio=4  runs=1160  worst= 10 ms  misses=0
+---- t = 37455 ms ----
+distance   C= 1 T=  5 prio=1  runs=7373  worst= 23 ms  misses=6140
+brakes     C= 2 T= 10 prio=2  runs=3689  worst= 18 ms  misses=1229
+buzzer     C= 3 T= 15 prio=3  runs=2461  worst= 13 ms  misses=0
+display    C=11 T= 30 prio=4  runs=1231  worst= 10 ms  misses=0
